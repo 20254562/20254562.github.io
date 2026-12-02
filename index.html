@@ -414,129 +414,99 @@
 
     </section><!-- /Services Section -->
 
-    <section id="kompetencijos" class="kompeticijos klase">
+   <section id="kompetencijos" class="kompeticijos klase">
 
-      <div class="container section-title" data-aos="fade-up">
+    <div class="container section-title" data-aos="fade-up">
         <h2>Kompetencijos</h2>
-      </div>
+    </div>
 
-      <div class="xp-korta container">
+    <div class="xp-korta container">
 
-    <div class="xp-bendras">
+        <div class="xp-bendras">
 
-        <div class="xp-info">
-            <p>Bendras XP:</p>
-            <h3>320 XP</h3>
+            <div class="xp-info">
+                <p>Bendras XP:</p>
+                <h3 id="bendrasXP">0 XP</h3>
+            </div>
+
+            <div class="xp-info">
+                <p>Lygis:</p>
+                <h3 id="dabartinisLygis">1</h3>
+            </div>
+
+            <div class="xp-info">
+                <p>Rangas:</p>
+                <h3 id="dabartinisRangas">Pradedantysis</h3>
+            </div>
+
         </div>
 
-        <div class="xp-info">
-            <p>Lygis:</p>
-            <h3>4</h3>
-        </div>
+        <p>Progresas iki kito lygio:
+            <span id="progresoTekstas">0%</span>
+        </p>
 
-        <div class="xp-info">
-            <p>Rangas:</p>
-            <h3>Profesionalas</h3>
+        <div class="xp-progresas">
+            <div class="xp-progresas-fill" id="xpProgresoJuosta">0%</div>
         </div>
 
     </div>
 
-    <p >Progresas iki kito lygio</p>
-
-     <div class="xp-progresas">
-        <div class="xp-progresas-fill">80%</div>
-     </div>
-
-  </div>
-
     <div class="statistika container">
 
-     <div class="statistikos_elementas">
-        <h3>7</h3>
-        <p>Bendras įgūdžių skaičius</p>
-     </div>
+        <div class="statistikos_elementas">
+            <h3 id="visuIigudziuSkaicius">7</h3>
+            <p>Bendras įgūdžių skaičius</p>
+        </div>
 
-     <div class="statistikos_elementas">
-        <h3>3</h3>
-        <p>Atliktų įgūdžių skaičius</p>
-     </div>
+        <div class="statistikos_elementas">
+            <h3 id="atliktuIigudziuSkaicius">0</h3>
+            <p>Atliktų įgūdžių skaičius</p>
+        </div>
 
-      <div class="statistikos_elementas">
-        <h3>43%</h3>
-        <p>Atliktų įgūdžių procentas</p>
-      </div>
+        <div class="statistikos_elementas">
+            <h3 id="atliktuIigudziuProcentas">0%</h3>
+            <p>Atliktų įgūdžių procentas</p>
+        </div>
 
-     </div>
+    </div>
 
-      <div  class="trys_sekcijos border container" >
+    <div class="trys_sekcijos border container">
 
-         <div class="sekcijos_elute planuojama">
+        <div class="sekcijos_elute planuojama"
+             data-statusas="Planuojama">
+
             <h3>Planuojama</h3>
+            <div class="igudziu-sarasas"></div>
 
-            <div class="skill-card">
-                <h4>C++ programavimas</h4>
-                <p>Būsena: Planuojama</p>
-                <span>40 XP</span>
-            </div>
-
-            <div class="skill-card">
-                <h4>Skaitmeninių grandinių analizė</h4>
-                <p>Būsena: Planuojama</p>
-                <span>40 XP</span>
-            </div>
         </div>
 
-        <div class="sekcijos_elute mokomasi">
+        <div class="sekcijos_elute mokomasi"
+             data-statusas="Mokomasi">
+
             <h3>Mokomasi</h3>
+            <div class="igudziu-sarasas"></div>
 
-            <div class="skill-card">
-                <h4>Mikrovaldiklio projektavimas</h4>
-                <p>Būsena: Mokomasi</p>
-                <span>50 XP</span>
-            </div>
-
-            <div class="skill-card">
-                <h4>Duomenų analizavimas</h4>
-                <p>Būsena: Mokomasi</p>
-                <span>45 XP</span>
-            </div>
         </div>
 
-        <div class="sekcijos_elute atlikta">
+        <div class="sekcijos_elute atlikta"
+             data-statusas="Atlikta">
+
             <h3>Atlikta</h3>
+            <div class="igudziu-sarasas"></div>
 
-            <div class="skill-card">
-                <h4>Analoginių grandinių analizė</h4>
-                <p>Būsena: Atlikta</p>
-                <span>60 XP</span>
-            </div>
-
-            <div class="skill-card">
-                <h4>Litavimas ir komponentų montavimas</h4>
-                <p>Būsena: Atlikta</p>
-                <span>45 XP</span>
-            </div>
-
-            <div class="skill-card">
-                <h4>Matavimo prietaisų naudojimas</h4>
-                <p>Būsena: Atlikta</p>
-                <span>40 XP</span>
-            </div>
         </div>
 
-      </div>
+     </div>
 
     </section>
 
-    <!-- Contact Section -->
     <section id="contact" class="contact section">
 
-      <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>kontaktai</h2>
       </div><!-- End Section Title -->
 
-      <div class="border" class="container" data-aos="fade" data-aos-delay="100">
+      <div class="container" data-aos="fade" data-aos-delay="100">
 
         <div class="row gy-4">
 
@@ -568,35 +538,91 @@
           </div>
 
           <div class="col-lg-8">
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+            <form id="ratingForm" class="php-email-form vertinimo-form" data-aos="fade-up" data-aos-delay="200">
               <div class="row gy-4">
 
                 <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  <input type="text" name="name" class="form-control" placeholder="Jūsų Vardas" required="">
+                </div>
+
+                <div class="col-md-6">
+                  <input type="text" name="pavard" class="form-control" placeholder="Pavardė" required="">
+                </div>
+
+                <div class="col-md-6">
+                  <input type="tel" id="phone" name="phone" class="form-control" placeholder="+370 6xx xxxxx" required="">
                 </div>
 
                 <div class="col-md-6 ">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                  <input type="email" class="form-control" name="email" placeholder="Jūsų paštas" required="">
                 </div>
 
                 <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                 <input type="text" class="form-control" name="address" placeholder="Jūsų adresas" required>
                 </div>
 
                 <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                 <label>Kaip vertinate svetainės dizainą?</label>
+                  <select class="form-control" name="dizainas" required>
+                   <option value="">Pasirinkite įvertinimą</option>
+                   <option value="1">1</option>
+                   <option value="2">2</option>
+                   <option value="3">3</option>
+                   <option value="4">4</option>
+                   <option value="5">5</option>
+                   <option value="6">6</option>
+                   <option value="7">7</option>
+                   <option value="8">8</option>
+                   <option value="9">9</option>
+                   <option value="10">10</option>
+                  </select>
+                </div>
+
+                <div class="col-md-12">
+                 <label>Kaip vertinate mano kompetencijas?</label>
+                  <select class="form-control" name="kompetencijos" required>
+                   <option value="">Pasirinkite įvertinimą</option>
+                   <option value="1">1</option>
+                   <option value="2">2</option>
+                   <option value="3">3</option>
+                   <option value="4">4</option>
+                   <option value="5">5</option>
+                   <option value="6">6</option>
+                   <option value="7">7</option>
+                   <option value="8">8</option>
+                   <option value="9">9</option>
+                   <option value="10">10</option>
+                  </select>
+                </div>
+
+                <div class="col-md-12">
+                 <label>Kaip vertinate mano pristatymą ir informaciją apie mane?</label>
+                  <select class="form-control" name="pristatymas" required>
+                   <option value="">Pasirinkite įvertinimą</option>
+                   <option value="1">1</option>
+                   <option value="2">2</option>
+                   <option value="3">3</option>
+                   <option value="4">4</option>
+                   <option value="5">5</option>
+                   <option value="6">6</option>
+                   <option value="7">7</option>
+                   <option value="8">8</option>
+                   <option value="9">9</option>
+                   <option value="10">10</option>
+                  </select>
                 </div>
 
                 <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                  <button type="submit" class="button">Siųsti žinutę</button>
+                 <button type="submit" id="submitBtn" class="button" disabled>Siųsti vertinimą</button>
+                 <button type="button" id="clearBtn" class="button"> Išvalyti </button>
                 </div>
-
               </div>
             </form>
+
+            <div class="rezultatu-konteineris">
+              <div id="formResults"></div>
+            </div>
+
           </div><!-- End Contact Form -->
 
         </div>
@@ -641,7 +667,7 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
+ <!-- <script src="assets/vendor/php-email-form/validate.js"></script> -->
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
@@ -653,6 +679,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 
